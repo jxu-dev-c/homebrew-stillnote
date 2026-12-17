@@ -1,6 +1,6 @@
 cask "stillnote" do
-  version "0.17.0"
-  sha256 "269fba4eb0713fbdfd7c9df6b743bf87b5e9da4440f91bf9ab9fa93e9fc727f1"
+  version "0.18.0"
+  sha256 "3a1fa3b79a61a2e5245f1a29123192cec33a9528e6cfe22e0342ee0848f97a7f"
 
   url "https://github.com/jxu-dev-c/homebrew-stillnote/releases/download/v#{version}/Stillnote-#{version}-macos-arm64.zip"
   name "Stillnote"
